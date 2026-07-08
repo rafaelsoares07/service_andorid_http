@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">service_comunicate_http_pc</string>
+    <string name="host_hint">Host (ex: 127.0.0.1)</string>
+    <string name="port_hint">Porta</string>
+    <string name="message_hint">Digite o texto para enviar ao PC</string>
+    <string name="send">Enviar</string>
+    <string name="status_idle">Pronto</string>
+    <string name="status_sending">Enviando…</string>
+    <string name="status_sent">Enviado ✔</string>
+    <string name="status_error">Erro: %1$s</string>
+    <string name="empty_message">Digite algo antes de enviar</string>
+</resources>
